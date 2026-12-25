@@ -27,12 +27,14 @@ Without a convenient way to sort dishes by price, users may spend additional tim
 
 **How might we help customers find dishes within their budget more easily?**
 
+
 ## 3. Problem Observation
 
 The initial product observation was that price-based sorting was available in restaurant menus on Zomato, while I could not find an equivalent option in the Swiggy menus I explored.
 
 This led me to investigate whether price sorting could improve the menu browsing experience.
 
+![Problem Observation](screenshots/problem-observation.png)
 ![Problem Observation](screenshots/problem-observation.png)
 
 ## 4. Proposed Solution
@@ -46,6 +48,7 @@ Keep **Recommended** as the default sorting option so the existing browsing expe
 
 ### Proposed Wireframe
 
+![Proposed Wireframe](screenshots/proposed-wireframe.png)
 ![Proposed Wireframe](screenshots/proposed-wireframe.png)
 
 ## 5. Product Management Approach
