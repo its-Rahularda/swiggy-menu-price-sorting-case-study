@@ -35,7 +35,6 @@ The initial product observation was that price-based sorting was available in re
 This led me to investigate whether price sorting could improve the menu browsing experience.
 
 ![Problem Observation](screenshots/problem-observation.png)
-![Problem Observation](screenshots/problem-observation.png)
 
 ## 4. Proposed Solution
 
@@ -48,7 +47,6 @@ Keep **Recommended** as the default sorting option so the existing browsing expe
 
 ### Proposed Wireframe
 
-![Proposed Wireframe](screenshots/proposed-wireframe.png)
 ![Proposed Wireframe](screenshots/proposed-wireframe.png)
 
 ## 5. Product Management Approach
